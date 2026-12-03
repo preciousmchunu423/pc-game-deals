@@ -87,3 +87,25 @@ footer {
     background-color: #172554;
     color: white;
 }
+
+
+/* LIVE SEARCH */
+
+.search-container {
+    margin: 20px 0;
+}
+
+#search-input {
+    width: 100%;
+    max-width: 450px;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#search-input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
