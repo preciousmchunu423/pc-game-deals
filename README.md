@@ -62,6 +62,4 @@ The application uses the eight games provided in the assessment. All prices are 
 - Add more games and supported stores.
 - Improve the search and filtering functionality.
 
-## Author
 
-Developed as part of the Silvertree Education Entry Assessment.
